@@ -57,6 +57,17 @@ body::before {
   mask-image: linear-gradient(to bottom, #000, transparent 92%);
 }
 
+.comic-dot-background {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  opacity: .74;
+  mix-blend-mode: screen;
+}
+
 button, a { color: inherit; font: inherit; }
 a { text-decoration: none; }
 button { border: 0; }
