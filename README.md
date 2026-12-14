@@ -29,8 +29,9 @@ In **Settings → Pages**, choose **Deploy from a branch**, then select **main**
 
 ## Updating content
 
-- Commission availability is manually maintained in `src/main.ts` (`SLOT_CAPACITY` and `BOOKED_SLOTS`).
-- Prices, policies, FAQs, and the Ko-fi link are in `index.html`.
+- Commission availability is manually maintained in `src/main.ts` (`capacity` and `booked`).
+- Prices, policies, and the Ko-fi link are in `index.html`.
 - Portfolio images are local WebP files in `public/art/`.
+- The Minecraft typeface is bundled locally from `src/assets/Minecraft.ttf`; it is listed as 100% Free on [DaFont](https://www.dafont.com/minecraft.font) (by Craftron Gaming).
 
 No runtime server or third-party image host is required.
